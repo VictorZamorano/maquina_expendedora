@@ -1,0 +1,14 @@
+# Entorno virtual
+.venv/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+
+# Configuración local de VS Code
+.vscode/
+
+# Base de datos local (si se genera archivo .db / .sqlite3)
+*.db
+*.sqlite
+*.sqlite3
